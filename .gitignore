@@ -1,24 +1,33 @@
-# Python cache files
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
 
 # Virtual environments
 venv/
 .venv/
 env/
 
-# IDE files
+# IDE
 .vscode/
 .idea/
 
-# Operating system files
+# Operating system
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Test and lint cache
+# Testing and linting
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
 # Environment variables
 .env
+
+# Build files
+build/
+dist/
+*.egg-info/

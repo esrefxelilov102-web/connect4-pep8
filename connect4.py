@@ -1,5 +1,3 @@
-"""Connect 4 oyunu: Tkinter əsaslı masaüstü tətbiqi."""
-
 import tkinter as tk
 from tkinter import messagebox, simpledialog
 import math
